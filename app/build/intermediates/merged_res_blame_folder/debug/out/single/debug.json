@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.escom.party.app-merged_res-50:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.escom.party.app-main-52:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.escom.party.app-merged_res-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.escom.party.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.escom.party.app-merged_res-50:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.escom.party.app-main-52:/drawable/ic_launcher_foreground.xml"
+    }
+]

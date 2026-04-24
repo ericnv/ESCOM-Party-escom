@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ESCOM Party</string>
+    <style name="Theme.ESCOMParty" parent="android:Theme.Material">
+    </style>
+</resources>
