@@ -1,0 +1,345 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:2:1-29:12
+INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:2:1-29:12
+INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:2:1-29:12
+INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:2:1-29:12
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\tonyp\.gradle\caches\transforms-3\3f1cde71e3eb1e936c4a893963353a49\transformed\material3-1.1.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\e62b6513b6b288469bbc0b58e5087e6e\transformed\navigation-common-2.7.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\3a0437fc49dcffd439af251b963bd170\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\beadd9c634c184dd9e903e719857e6a4\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\b2950d94b4ea00040d376ef463376278\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\9295911bb829ae988908f60fd51e7f68\transformed\navigation-compose-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\e17a5dcf19061ff83aaee96ee9bfca5c\transformed\activity-ktx-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\83a9f21d34709d7c30f382a0cc19a2c2\transformed\activity-compose-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\441624b9820e8cee4076b8101113eb6e\transformed\material-ripple-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-core:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\7fbc8f5efef9bc6c3e3e11180752c6ca\transformed\material-icons-core-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\7c04a425aee5c45afedb3829b5679ff6\transformed\material-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\fb63021fc6d844def03fa576840f4f9d\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\1bc5df8a948759bb363e23f0ae91a8a5\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\a787867b9cd974a33e170a18db80f6af\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\bc1036369d5a34e4582df88101cf6b27\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\569d24bebc31bae36a96cb05ca75a807\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\60a2c1902439a17174418f63ba09990d\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\7d0756acd64cae419914582d210e92bd\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\5dd37e00a401be55fa1bb63f7e305f0e\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\139a00be43b4a0dba444cecf1c908fad\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\2090594e0b9d41e9815d14a098e45d97\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\bfe448370c250cd6d84b22bb5b7b9d4c\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\tonyp\.gradle\caches\transforms-3\b2812d9260c793d61425357cde75a984\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\9bbd1f01de49f2eeff7694df707d1c52\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\b9c3dea0904e12f2ca587288d5b97590\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\e10947808c7ae8dc7fc95ecedc3a0be5\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\tonyp\.gradle\caches\transforms-3\a1924f352befdd4f96f4adee3b94a3f7\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\1777f1cb70268445c99d331d6209d2e6\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\dbb01ec9688e9d710352710f0a9267c8\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\72f29a178ea5acf979c8423febf1d352\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\996f2124e6bf69f35f17c06c76198a97\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\54bbd2c92fd135fb9f2b8441e18c28ae\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\0ee9ace73190ed32e6464eb713c0716e\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\8e42c662eef3608faaf4c05ef26eeb59\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\b4f8a522a70850ee2710e268ab7a4877\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\ac75748b573c45df98015aacc0ea07ab\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\8b1496cfc15c5a9c1dc9204f7c297c12\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\e5af880335e6bfea74f0ed49152895e4\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\f909db10f3b890fccb53c6f5deaf02ef\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\339e4330c4dcc3fbeaa16107bfb6f126\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\f24078f8556199d64ab2637510c6e5e9\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\tonyp\.gradle\caches\transforms-3\b99e66e1b3e358577e5eaf9c1a24cb99\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\dac914854bd160aaf14f0222b24f2075\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\992c1f75d97e15101477ec81704e0fb2\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.BLUETOOTH
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:5:5-68
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:5:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:6:5-74
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:6:22-71
+uses-permission#android.permission.CHANGE_NETWORK_STATE
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:8:22-73
+application
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:10:5-27:19
+INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:10:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\f24078f8556199d64ab2637510c6e5e9\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\f24078f8556199d64ab2637510c6e5e9\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\dac914854bd160aaf14f0222b24f2075\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\dac914854bd160aaf14f0222b24f2075\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:13:9-41
+	android:icon
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:12:9-43
+	android:allowBackup
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:15:9-48
+activity#com.escom.party.MainActivity
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:17:9-25:20
+	android:exported
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:19:13-36
+	android:theme
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:20:13-52
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:18:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:21:13-24:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:22:17-69
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:22:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:23:17-77
+	android:name
+		ADDED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml:23:27-74
+uses-sdk
+INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\tonyp\.gradle\caches\transforms-3\3f1cde71e3eb1e936c4a893963353a49\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\tonyp\.gradle\caches\transforms-3\3f1cde71e3eb1e936c4a893963353a49\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\e62b6513b6b288469bbc0b58e5087e6e\transformed\navigation-common-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\e62b6513b6b288469bbc0b58e5087e6e\transformed\navigation-common-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\3a0437fc49dcffd439af251b963bd170\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\3a0437fc49dcffd439af251b963bd170\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\beadd9c634c184dd9e903e719857e6a4\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\beadd9c634c184dd9e903e719857e6a4\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\b2950d94b4ea00040d376ef463376278\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\b2950d94b4ea00040d376ef463376278\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\9295911bb829ae988908f60fd51e7f68\transformed\navigation-compose-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\tonyp\.gradle\caches\transforms-3\9295911bb829ae988908f60fd51e7f68\transformed\navigation-compose-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\e17a5dcf19061ff83aaee96ee9bfca5c\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\e17a5dcf19061ff83aaee96ee9bfca5c\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\83a9f21d34709d7c30f382a0cc19a2c2\transformed\activity-compose-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\83a9f21d34709d7c30f382a0cc19a2c2\transformed\activity-compose-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\441624b9820e8cee4076b8101113eb6e\transformed\material-ripple-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\441624b9820e8cee4076b8101113eb6e\transformed\material-ripple-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\7fbc8f5efef9bc6c3e3e11180752c6ca\transformed\material-icons-core-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\7fbc8f5efef9bc6c3e3e11180752c6ca\transformed\material-icons-core-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\7c04a425aee5c45afedb3829b5679ff6\transformed\material-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material:1.4.1] C:\Users\tonyp\.gradle\caches\transforms-3\7c04a425aee5c45afedb3829b5679ff6\transformed\material-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\fb63021fc6d844def03fa576840f4f9d\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\fb63021fc6d844def03fa576840f4f9d\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\1bc5df8a948759bb363e23f0ae91a8a5\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\1bc5df8a948759bb363e23f0ae91a8a5\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\a787867b9cd974a33e170a18db80f6af\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\a787867b9cd974a33e170a18db80f6af\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\bc1036369d5a34e4582df88101cf6b27\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\bc1036369d5a34e4582df88101cf6b27\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\569d24bebc31bae36a96cb05ca75a807\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\569d24bebc31bae36a96cb05ca75a807\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\60a2c1902439a17174418f63ba09990d\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\60a2c1902439a17174418f63ba09990d\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\7d0756acd64cae419914582d210e92bd\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\7d0756acd64cae419914582d210e92bd\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\5dd37e00a401be55fa1bb63f7e305f0e\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\5dd37e00a401be55fa1bb63f7e305f0e\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\139a00be43b4a0dba444cecf1c908fad\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\139a00be43b4a0dba444cecf1c908fad\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\2090594e0b9d41e9815d14a098e45d97\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\2090594e0b9d41e9815d14a098e45d97\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\bfe448370c250cd6d84b22bb5b7b9d4c\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\bfe448370c250cd6d84b22bb5b7b9d4c\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\tonyp\.gradle\caches\transforms-3\b2812d9260c793d61425357cde75a984\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\tonyp\.gradle\caches\transforms-3\b2812d9260c793d61425357cde75a984\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\9bbd1f01de49f2eeff7694df707d1c52\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\9bbd1f01de49f2eeff7694df707d1c52\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\b9c3dea0904e12f2ca587288d5b97590\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\b9c3dea0904e12f2ca587288d5b97590\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\e10947808c7ae8dc7fc95ecedc3a0be5\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\e10947808c7ae8dc7fc95ecedc3a0be5\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\tonyp\.gradle\caches\transforms-3\a1924f352befdd4f96f4adee3b94a3f7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\tonyp\.gradle\caches\transforms-3\a1924f352befdd4f96f4adee3b94a3f7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\1777f1cb70268445c99d331d6209d2e6\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\1777f1cb70268445c99d331d6209d2e6\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\dbb01ec9688e9d710352710f0a9267c8\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\dbb01ec9688e9d710352710f0a9267c8\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\72f29a178ea5acf979c8423febf1d352\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\72f29a178ea5acf979c8423febf1d352\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\996f2124e6bf69f35f17c06c76198a97\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\996f2124e6bf69f35f17c06c76198a97\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\54bbd2c92fd135fb9f2b8441e18c28ae\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\54bbd2c92fd135fb9f2b8441e18c28ae\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\0ee9ace73190ed32e6464eb713c0716e\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\tonyp\.gradle\caches\transforms-3\0ee9ace73190ed32e6464eb713c0716e\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\8e42c662eef3608faaf4c05ef26eeb59\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\8e42c662eef3608faaf4c05ef26eeb59\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\b4f8a522a70850ee2710e268ab7a4877\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\b4f8a522a70850ee2710e268ab7a4877\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\ac75748b573c45df98015aacc0ea07ab\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\ac75748b573c45df98015aacc0ea07ab\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\8b1496cfc15c5a9c1dc9204f7c297c12\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\8b1496cfc15c5a9c1dc9204f7c297c12\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\e5af880335e6bfea74f0ed49152895e4\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\e5af880335e6bfea74f0ed49152895e4\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\f909db10f3b890fccb53c6f5deaf02ef\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\f909db10f3b890fccb53c6f5deaf02ef\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\339e4330c4dcc3fbeaa16107bfb6f126\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\339e4330c4dcc3fbeaa16107bfb6f126\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\f24078f8556199d64ab2637510c6e5e9\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\f24078f8556199d64ab2637510c6e5e9\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\tonyp\.gradle\caches\transforms-3\b99e66e1b3e358577e5eaf9c1a24cb99\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\tonyp\.gradle\caches\transforms-3\b99e66e1b3e358577e5eaf9c1a24cb99\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\dac914854bd160aaf14f0222b24f2075\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\dac914854bd160aaf14f0222b24f2075\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\992c1f75d97e15101477ec81704e0fb2\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\tonyp\.gradle\caches\transforms-3\992c1f75d97e15101477ec81704e0fb2\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\tonyp\OneDrive\Documentos\GitHub\ESCOM-Party-escom\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\dac914854bd160aaf14f0222b24f2075\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\tonyp\.gradle\caches\transforms-3\dac914854bd160aaf14f0222b24f2075\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\tonyp\.gradle\caches\transforms-3\289071dd94c37863bf60b4166dd50a59\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\tonyp\.gradle\caches\transforms-3\fc634e5674df86fd29fdadc3514fac57\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\883a7e91a37fd4f76658a514bb8cb181\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\tonyp\.gradle\caches\transforms-3\391205d22b4a475478c53d46b913db3a\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:24:13-63
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.escom.party.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.escom.party.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\tonyp\.gradle\caches\transforms-3\f23e95a0fb0ac81f840512f02915cc80\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\tonyp\.gradle\caches\transforms-3\76559d810210792045e76b5bcb8f11e2\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
