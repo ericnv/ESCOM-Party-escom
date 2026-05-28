@@ -4,6 +4,7 @@ import com.escom.party.model.GameEvent
 import com.escom.party.model.MinigameOutcome
 import com.escom.party.model.Player
 import com.escom.party.network.MultiplayerManager
+import com.escom.party.utils.GameSensorManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -20,7 +21,8 @@ enum class CompiladordicePhase {
 
 class CompiladordiceViewModel(
     private val localPlayer: Player,
-    private val multiplayerManager: MultiplayerManager
+    private val multiplayerManager: MultiplayerManager,
+    private val sensorManager: GameSensorManager? = null
 ) {
     private val viewModelScope = CoroutineScope(Job() + Dispatchers.Main)
 
@@ -52,6 +54,19 @@ class CompiladordiceViewModel(
         viewModelScope.launch {
             multiplayerManager.incomingEvents.collect { event ->
                 handleRemoteEvent(event)
+            }
+        }
+
+        // Escuchar eventos de shake del acelerómetro
+        if (sensorManager != null) {
+            viewModelScope.launch {
+                sensorManager.isShaking.collect { isShaking ->
+                    if (isShaking && _phase.value == CompiladordicePhase.PLAYER_TURN) {
+                        // Shake activado: seleccionar botón aleatorio o poder especial
+                        val randomButton = Random.nextInt(0, 4)
+                        onButtonTapped(randomButton)
+                    }
+                }
             }
         }
     }
@@ -169,5 +184,8 @@ class CompiladordiceViewModel(
         playerSequence.clear()
     }
 
-    fun onCleared() { viewModelScope.cancel() }
+    fun onCleared() { 
+        sensorManager?.stopListening()
+        viewModelScope.cancel() 
+    }
 }

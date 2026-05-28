@@ -12,6 +12,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -20,14 +21,17 @@ import com.escom.party.game.GameSession
 import com.escom.party.minigames.compilador_dice.CompiladordicePhase.*
 import com.escom.party.network.MultiplayerModule
 import com.escom.party.ui.theme.ESCOMColors
+import com.escom.party.utils.GameSensorManager
 
 @Composable
 fun CompiladordiceScreen(navController: NavController) {
     val manager     = MultiplayerModule.manager
     val localPlayer = MultiplayerModule.getLocalPlayer()
+    val context     = LocalContext.current
+    val sensorManager = remember { GameSensorManager.getInstance(context) }
 
     val viewModel = remember {
-        CompiladordiceViewModel(localPlayer, manager)
+        CompiladordiceViewModel(localPlayer, manager, sensorManager)
     }
 
     val phase            = viewModel.phase.collectAsState()
@@ -36,8 +40,16 @@ fun CompiladordiceScreen(navController: NavController) {
     val scores           = viewModel.scores.collectAsState()
     val outcome          = viewModel.outcome.collectAsState()
 
+    // Iniciar escucha de sensores
+    LaunchedEffect(Unit) {
+        sensorManager.startListening()
+    }
+
     DisposableEffect(Unit) {
-        onDispose { viewModel.onCleared() }
+        onDispose { 
+            viewModel.onCleared()
+            sensorManager.stopListening()
+        }
     }
 
     Column(
