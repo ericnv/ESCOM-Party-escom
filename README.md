@@ -1,199 +1,135 @@
-# ESCOM Party - Juego de Mesa Android
+## ESCOM Party — Android Board-Game (English)
 
-Una aplicación Android estilo Mario Party ambientada en la carrera de Ingeniería en Sistemas Computacionales (ESCOM).
+ESCOM Party is an Android party-board game inspired by Mario Party and themed around the ESCOM engineering program. Players compete in short minigames, collect points, and can play together locally or over a multiplayer channel.
 
-## Estructura del Proyecto
+This README provides a concise overview of the repository, architecture, core systems, and how to build and run the app.
+
+**Highlights**
+- Kotlin + Jetpack Compose UI
+- Feature-oriented screens and ViewModels
+- Event-based multiplayer contract (swap easily between local, Bluetooth or network)
+- Modular minigames (first: "Compiler Dice" Simon-like minigame)
+
+## Repository layout
 
 ```
-mario_party/
-├── app/
+ESCOM-Party-escom/
+├── app/                       # Android client (Kotlin + Compose)
 │   ├── src/main/
 │   │   ├── java/com/escom/party/
-│   │   │   ├── model/                           # Data classes (Player, GameEvent)
-│   │   │   ├── network/                         # Gestión de conexión multijugador
-│   │   │   ├── ui/
-│   │   │   │   ├── theme/                      # Colores y estilos
-│   │   │   │   └── screens/                    # Pantallas principales
-│   │   │   └── minigames/
-│   │   │       └── compilador_dice/            # Primer minijuego
-│   │   ├── AndroidManifest.xml
-│   │   └── res/                                 # Recursos
+│   │   │   ├── model/          # Data classes: Player, GameEvent, MinigameState
+│   │   │   ├── network/        # Multiplayer interface and implementations
+│   │   │   ├── ui/             # Screens, theme, components
+│   │   │   └── minigames/      # Minigame implementations (compilador_dice/ ...)
 │   └── build.gradle.kts
-├── build.gradle.kts                             # Configuración raíz
+├── build.gradle.kts
 └── settings.gradle.kts
 ```
 
-## PARTE 1 - ARQUITECTURA BASE
+## Architecture overview
 
-### 1. **model/Player.kt**
-- Data class serializable con UUID, nombre, score e indicador de host
-- Compatible con JSON para transmisión por red
+The codebase follows a simple separation of concerns that keeps gameplay logic testable and network-agnostic:
 
-### 2. **model/GameEvent.kt**
-- Sealed class que define todos los eventos del juego
-- Eventos: `PlayerJoined`, `PlayerLeft`, `GameStarted`, `MinigameAction`, `MinigameResult`
-- Los minijuegos SOLO interactúan mediante estos eventos
-- Agnóstico del medio de conexión
+- Model: immutable data classes under `model/` (`Player`, `GameEvent`, etc.)
+- Minigames: self-contained feature modules that only emit/consume `GameEvent`s
+- Multiplayer contract: `MultiplayerManager` interface exposes `incomingEvents` (Flow) and `connectedPlayers` (StateFlow)
+- UI: Jetpack Compose screens observe ViewModel state and send local intents
 
-### 3. **network/MultiplayerManager.kt**
-- Interfaz que define el contrato para multijugador
-- Properties: `incomingEvents` (Flow), `connectedPlayers` (StateFlow)
-- Functions: `sendEvent()`, `disconnect()`
-- Los ViewModels dependen de esta interfaz, no de implementaciones concretas
+This design allows swapping the multiplayer transport without touching minigame or UI code.
 
-### 4. **network/LocalMultiplayerManager.kt**
-- Implementación "loopback" para desarrollo sin Bluetooth
-- Los eventos se envían y regresan inmediatamente
-- Permite testear minijuegos sin hardware real
+### Multiplayer contract
 
-### 5. **network/MultiplayerModule.kt**
-- Singleton que provee la instancia global del MultiplayerManager
-- **PUNTO CLAVE**: Para cambiar a Bluetooth, solo modifica esta línea:
-  ```kotlin
-  val manager: MultiplayerManager = BluetoothMultiplayerManager(...)
-  ```
-- Nada más necesita cambiar
+The project defines a single interface for multiplayer interactions. Implementations include a local loopback for development and can be replaced with Bluetooth, Wi‑Fi Direct, or a networked manager.
 
-**Ventaja de la arquitectura:** Los minijuegos nunca saben si están en red o local. Solo emiten/reciben GameEvents.
+Key responsibilities:
 
----
+- `incomingEvents`: a `Flow<GameEvent>` of remote or local events
+- `connectedPlayers`: `StateFlow<List<Player>>` with lobby state
+- `sendEvent(GameEvent)`: publish a local action to other peers
+- `disconnect()`: clean up transport
 
-## PARTE 2 - NAVEGACIÓN Y MENÚ
+ViewModels depend on this interface rather than concrete implementations.
 
-### 6. **ui/theme/Color.kt**
-- Paleta de colores personalizada:
-  - Background: `#0D0D1A` (negro profundo)
-  - Primary: `#E63946` (rojo)
-  - Secondary: `#00D4AA` (cyan)
-  - Accent: `#FFD60A` (amarillo)
-  - Botones Compilador: Rojo, Verde, Azul, Amarillo
+## Core features
 
-### 7. **MainActivity.kt**
-- Configura el tema ESCOMPartyTheme
-- NavHost con rutas:
-  - "menu" → MenuScreen
-  - "lobby" → LobbyScreen
-  - "compilador_dice" → CompiladordiceScreen
-  - "debug_blitz" → DebugBlitzScreen (placeholder)
-  - "pull_request" → PullRequestScreen (placeholder)
+**Lobby & navigation**
+- `MainActivity` sets up the theme and navigation host with routes: Menu, Lobby, and each minigame screen.
+- `LobbyScreen` shows connected players, host flag, and a ready/start flow.
 
-### 8. **MenuScreen.kt**
-- Título "ESCOM PARTY" en rojo y subtítulo en cyan
-- 3 botones para minijuegos
-- 1 botón especial "MULTIJUGADOR" para lobby
+**Minigames**
+- Minigames are implemented under `minigames/` and communicate only via `GameEvent` objects.
+- The first implemented minigame is `compilador_dice` — a Simon-like memory game with 4 colored buttons.
 
-### 9. **LobbyScreen.kt**
-- Muestra "Sala de espera"
-- Lista de jugadores conectados desde `MultiplayerModule.manager.connectedPlayers`
-- Información per-jugador: nombre, score, indicador de host
+Compiler Dice — short summary:
+- 4-button grid (Red, Green, Blue, Yellow)
+- Machine phase: play a sequence of flashes
+- Player phase: repeat the sequence
+- Progress through rounds; 10 rounds = win
+- Multiplayer-safe: each button tap is emitted as a `MinigameAction` event and processed identically whether it originated locally or from the network
 
----
-
-## PARTE 3 - EL COMPILADOR DICE 🎲
-
-Minijuego Simon Says con temática de compilador.
-
-### **MECÁNICA:**
-
-1. **4 botones en grid 2x2** con colores: Rojo, Verde, Azul, Amarillo
-2. **Fase máquina:** Generar secuencia aleatoria → botones destellen 500ms ON, 300ms OFF
-3. **Fase jugador:** El jugador repite tapping en orden correcto
-4. **Validación:**
-   - Si falla → LOSE
-   - Si completa → siguiente ronda
-   - **10 rondas ganadas** → WIN
-5. **Animación:** Color animado con `animateColorAsState`
-
-### **INTEGRACIÓN MULTIJUGADOR:**
+Example event flow (pseudocode):
 
 ```kotlin
-fun onButtonTapped(buttonIndex: Int) {
-    // 1. Enviar evento de red
-    val action = GameEvent.MinigameAction(
-        playerId = localPlayer.id,
-        action = "BUTTON_TAP",
-        payload = buttonIndex.toString()
-    )
-    multiplayerManager.sendEvent(action)
-    
-    // 2. Procesar localmente (MISMA FUNCIÓN)
-    processButtonTap(buttonIndex)
-}
+// Local player taps the button
+multiplayerManager.sendEvent(GameEvent.MinigameAction(...))
+processButtonTap(index) // same logic for remote events
 ```
 
-**La función `processButtonTap()` es idéntica si la acción vino de:**
-- Pantalla local del jugador
-- Red (otro jugador)
+**Networking implementations**
+- `LocalMultiplayerManager`: loopback transport used for single-device testing
+- `BluetoothMultiplayerManager` (planned): drop-in replacement for local wireless play
 
-Esto permite que múltiples jugadores interactúen simultáneamente.
+## Dependencies
 
-### **Archivos:**
-
-**CompiladordiceViewModel.kt**
-- Recibe `MultiplayerManager` y `Player` en constructor (inyección manual sin Hilt)
-- States: `phase`, `highlightedButton`, `round`, `scores`
-- Functions: `startGame()`, `onButtonTapped(index)`, `reset()`
-- Maneja eventos remotos automáticamente
-
-**CompiladordiceScreen.kt**
-- Grid 2x2 de botones con animación de color
-- Texto de estado dinámico
-- Botón "INICIAR JUEGO" solo en fase IDLE
-- ResultOverlay para ganar/perder con opciones Reintentar/Menú
-- Usa `animateColorAsState` para brightness del botón
-
----
-
-## DEPENDENCIAS
+Minimal set used by the project:
 
 ```kotlin
-// Compose UI
-androidx.compose.ui:ui:1.5.4
-androidx.compose.material3:material3:1.1.2
-androidx.navigation:navigation-compose:2.7.5
-
-// Coroutines (para async)
-org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3
-org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3
-
-// Serialization (JSON para red)
-org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.0
+androidx.compose.ui:ui
+androidx.compose.material3:material3
+androidx.navigation:navigation-compose
+org.jetbrains.kotlinx:kotlinx-coroutines-android
+org.jetbrains.kotlinx:kotlinx-serialization-json
 ```
 
-**Sin librerías adicionales:** No usa Hilt, Room, Retrofit, etc. Solo lo esencial.
+No DI framework or Room is required in the initial iteration — ViewModels are instantiated manually and state is kept in memory.
 
----
+## Build & run
 
-## CÓMO COMPILAR Y EJECUTAR
+From the repository root:
 
 ```bash
-# Compilar
+# Build
 ./gradlew build
 
-# Ejecutar en emulador
+# Install debug build on a connected device or emulator
 ./gradlew installDebug
 
-# O directamente en Android Studio
-gradlew assembleDebug
+# Or use Android Studio to run the app
 ```
 
+## Project status
+
+What works today:
+- Core UI navigation and theme
+- Lobby and local multiplayer loopback
+- `Compiler Dice` minigame with local and event-driven multiplayer support
+
+Planned / not yet implemented:
+- Bluetooth / Wi‑Fi Direct transport implementation
+- Persistent storage for players and scores
+- Additional minigames and polish (sound, animations)
+
+## Contributing & next steps
+
+- Add new minigame under `app/src/main/java/com/escom/party/minigames/` and follow the `GameEvent` contract
+- Implement a new `MultiplayerManager` and register it in `MultiplayerModule` to change transport
+- Consider integrating Hilt and Room once persistent leaderboards or complex injection are required
+
+If you want, I can also:
+- produce a short CONTRIBUTING.md with guidelines
+- scaffold a Bluetooth transport using Nearby or classic Bluetooth
+
 ---
 
-## PRÓXIMOS PASOS (Versión 2)
+If you'd like any section expanded (API examples, file links, or a Spanish translation), tell me which parts to include.
 
-1. **Bluetooth/WiFi Direct:** Reemplazar `MultiplayerModule.kt` con `BluetoothMultiplayerManager`
-2. **Minijuegos 2 y 3:** Debug Blitz y Pull Request
-3. **Lógica de turnos:** Sistema para determinar turno de cada jugador
-4. **Visualización remota:** Mostrar acciones de otros jugadores en tiempo real
-5. **Sonidos y efectos:** Animaciones en las transiciones
-
----
-
-## NOTAS DEL DESARROLLADOR
-
-- **Sin Hilt:** ViewModel se instancia manualmente: `remember { CompiladordiceViewModel(...) }`
-- **Sin Room:** No hay persistencia local aún
-- **Flow-based:** Usa `StateFlow` y `Flow` para reactividad
-- **Nivel básico:** Código legible y bien comentado en español
-
-¡Listo para la siguiente fase! 🎮
